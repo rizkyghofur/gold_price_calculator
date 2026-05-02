@@ -1,5 +1,6 @@
 name: gold_price_calculator
-description: "A new Flutter project."
+description: "A Flutter application to calculate the price of gold based on its
+  karat and weight."
 publish_to: "none"
 version: 0.1.0+1
 
