@@ -1,0 +1,26 @@
+{
+  "@@locale": "en",
+  "appTitle": "Gold Calculator",
+  "karatLabel": "Select Karat",
+  "weightLabel": "Weight (gram)",
+  "weightHint": "Enter gold weight",
+  "weightEmptyError": "Weight cannot be empty",
+  "weightInvalidError": "Invalid weight",
+  "calculationResult": "Calculation Result:",
+  "pricePerGram24K": "Price per Gram (24K)",
+  "pricePerGram22K": "Price per Gram (22K)",
+  "pricePerGram18K": "Price per Gram (18K)",
+  "totalEstimation": "Total Estimation Price",
+  "lastUpdate": "Last Update: {date}",
+  "@lastUpdate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "retry": "Retry",
+  "noData": "No data available",
+  "refresh": "Refresh",
+  "selectLanguage": "Select Language"
+}

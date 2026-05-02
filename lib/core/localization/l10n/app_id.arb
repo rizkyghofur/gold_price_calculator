@@ -1,0 +1,26 @@
+{
+  "@@locale": "id",
+  "appTitle": "Kalkulator Emas",
+  "karatLabel": "Pilih Karat",
+  "weightLabel": "Berat (gram)",
+  "weightHint": "Masukkan berat emas",
+  "weightEmptyError": "Berat tidak boleh kosong",
+  "weightInvalidError": "Berat tidak valid",
+  "calculationResult": "Hasil Perhitungan:",
+  "pricePerGram24K": "Harga per Gram (24K)",
+  "pricePerGram22K": "Harga per Gram (22K)",
+  "pricePerGram18K": "Harga per Gram (18K)",
+  "totalEstimation": "Total Estimasi Harga",
+  "lastUpdate": "Terakhir Update: {date}",
+  "@lastUpdate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "retry": "Coba Lagi",
+  "noData": "Data tidak tersedia",
+  "refresh": "Segarkan",
+  "selectLanguage": "Ubah Bahasa"
+}
