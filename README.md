@@ -4,8 +4,9 @@ A Flutter application to calculate the price of gold based on its karat and weig
 
 ## Screenshots
 
-![Gold Calculator Light Mode](assets/screenshots/1.png)
-![Gold Calculator Dark Mode](assets/screenshots/2.png)
+| Light Mode | Dark Mode |
+| :---: | :---: |
+| <img src="assets/screenshots/1.png" width="300" alt="Light Mode" /> | <img src="assets/screenshots/2.png" width="300" alt="Dark Mode" /> |
 
 ## Features
 
