@@ -2,6 +2,11 @@
 
 A Flutter application to calculate the price of gold based on its karat and weight.
 
+## Screenshots
+
+![Gold Calculator Light Mode](assets/screenshots/1.png)
+![Gold Calculator Dark Mode](assets/screenshots/2.png)
+
 ## Features
 
 - **Real-time Price Fetching**: Fetch the latest gold price from a mock API.
